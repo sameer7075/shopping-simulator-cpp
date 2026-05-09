@@ -1,0 +1,135 @@
+Thu Dec  5 10:44:04 2024|sanan|Login|Sucess
+Thu Dec  5 16:28:31 2024|sami|Login|Failure
+Thu Dec  5 16:28:38 2024|subhan|Login|Failure
+Thu Dec  5 16:28:45 2024|sami|Login|Sucess
+Thu Dec  5 16:29:53 2024|sami|Login|Sucess
+Thu Dec  5 16:32:48 2024|ahmed|Login|Sucess
+Thu Dec  5 16:33:24 2024|adm|Login|Sucess
+Thu Dec  5 16:36:54 2024|adm|Login|Sucess
+Thu Dec  5 16:45:33 2024|adm|Login|Sucess
+Thu Dec  5 16:49:18 2024|adm|Login|Sucess
+Thu Dec  5 17:11:39 2024|adm|Login|Sucess
+Thu Dec  5 19:29:59 2024|adm|Login|Sucess
+Thu Dec  5 20:31:32 2024|sami|Login|Sucess
+Thu Dec  5 20:38:00 2024|ahmed|Login|Sucess
+Thu Dec  5 23:01:13 2024|adm|Login|Sucess
+Thu Dec  5 23:03:51 2024|ahmed|Login|Sucess
+Thu Dec  5 23:04:05 2024|ahmed|Inventory Update|Sucess
+Thu Dec  5 23:04:16 2024|ahmed|Inventory Update|Sucess
+Thu Dec  5 23:05:02 2024|ahmed|Login|Sucess
+Thu Dec  5 23:05:27 2024|ahmed|Inventory Update|Sucess
+Thu Dec  5 23:05:37 2024|ahmed|Login|Sucess
+Thu Dec  5 23:07:13 2024|ahmed|Discount Added|Sucess
+Thu Dec  5 23:07:29 2024|adm|Login|Sucess
+Thu Dec  5 23:17:26 2024|ahmed|Login|Sucess
+Thu Dec  5 23:18:26 2024|ahmed|Discount Deleted|Sucess
+Thu Dec  5 23:21:18 2024|ahmed|Login|Sucess
+Thu Dec  5 23:21:37 2024|ahmed|Discount Deleted|Failure
+Thu Dec  5 23:30:21 2024|ahmed|Login|Sucess
+Thu Dec  5 23:32:35 2024|ahmed|Discount Added|Failure
+Thu Dec  5 23:33:41 2024|ahmed|Discount Added|Sucess
+Thu Dec  5 23:33:50 2024|ahmed|Discount Delete|Sucess
+Thu Dec  5 23:38:35 2024|ahmed|Login|Sucess
+Thu Dec  5 23:39:36 2024|ahmed|Discount Added|Failure
+Thu Dec  5 23:45:31 2024|ahmed|Login|Sucess
+Fri Dec  6 00:12:21 2024|ahmed|Login|Sucess
+Fri Dec  6 00:13:17 2024|ahmed|Login|Sucess
+Fri Dec  6 00:13:30 2024|ahmed|Discount Added|Sucess
+Fri Dec  6 00:14:51 2024|subhan|Login|Failure
+Fri Dec  6 00:14:59 2024|subhan|Login|Failure
+Fri Dec  6 00:15:28 2024|adm|Login|Sucess
+Fri Dec  6 00:17:22 2024|adm|Login|Sucess
+Fri Dec  6 00:19:42 2024|ahmed|Login|Sucess
+Fri Dec  6 00:21:22 2024|ahmed|Login|Sucess
+Fri Dec  6 00:26:44 2024|ahmed|Login|Failure
+Fri Dec  6 00:26:50 2024|ahmed|Login|Sucess
+Fri Dec  6 00:27:16 2024|adm|Login|Sucess
+Fri Dec  6 00:28:57 2024|adm|Login|Sucess
+Fri Dec  6 15:18:41 2024|sami|Login|Sucess
+Fri Dec  6 15:36:54 2024|s|Login|Failure
+Fri Dec  6 16:02:40 2024|wajeeh|Login|Failure
+Fri Dec  6 16:02:47 2024|wajeeh|Login|Failure
+Fri Dec  6 16:03:19 2024|wajeeh|Login|Sucess
+Fri Dec  6 16:09:55 2024|sami|Login|Sucess
+Fri Dec  6 16:10:59 2024|sami|Login|Sucess
+Fri Dec  6 16:15:28 2024|sami|Login|Sucess
+Fri Dec  6 16:25:39 2024|sami|Login|Sucess
+Fri Dec  6 16:27:48 2024|sai|Login|Failure
+Fri Dec  6 16:27:52 2024|sami|Login|Sucess
+Fri Dec  6 16:55:37 2024|sami|Login|Sucess
+Fri Dec  6 16:56:58 2024|sami|Login|Sucess
+Fri Dec  6 16:58:12 2024|adm|Login|Sucess
+Fri Dec  6 16:58:30 2024|adm|Inventory Update|Sucess
+Fri Dec  6 16:58:52 2024|adm|Inventory Update|Sucess
+Fri Dec  6 16:59:56 2024|adm|Login|Sucess
+Fri Dec  6 17:02:13 2024|adm|Login|Sucess
+Fri Dec  6 17:02:24 2024|adm|Inventory Update|Sucess
+Fri Dec  6 17:57:55 2024|adm|Login|Sucess
+Fri Dec  6 17:58:03 2024|adm|Inventory Update|Sucess
+Fri Dec  6 17:59:25 2024|adm|Login|Sucess
+Fri Dec  6 17:59:41 2024|adm|Inventory Update|Sucess
+Fri Dec  6 18:03:47 2024|adm|Inventory Update|Sucess
+Fri Dec  6 18:05:59 2024|adm|Login|Sucess
+Fri Dec  6 18:06:11 2024|adm|Inventory Update|Sucess
+Fri Dec  6 18:08:03 2024|adm|Inventory Update|Sucess
+Fri Dec  6 18:11:23 2024|adm|Inventory Update|Sucess
+Fri Dec  6 18:12:19 2024|adm|Login|Sucess
+Fri Dec  6 18:12:25 2024|adm|Inventory Update|Sucess
+Fri Dec  6 18:47:46 2024|adm|Login|Sucess
+Fri Dec  6 18:47:53 2024|adm|Inventory Update|Sucess
+Fri Dec  6 22:06:47 2024|adm|Login|Sucess
+Fri Dec  6 22:07:05 2024|adm|Inventory Update|Sucess
+Fri Dec  6 22:07:47 2024|adm|Inventory Update|Sucess
+Fri Dec  6 22:17:28 2024||Login|Failure
+Fri Dec  6 22:21:22 2024|sami|Login|Sucess
+Fri Dec  6 22:27:05 2024|sami|Login|Sucess
+Fri Dec  6 22:27:53 2024|sami|Login|Sucess
+Fri Dec  6 22:29:31 2024|adm|Login|Sucess
+Sat Dec  7 00:04:56 2024|adm|Login|Sucess
+Sat Dec  7 00:07:00 2024|tom|Login|Sucess
+Sat Dec  7 00:07:52 2024|tom|Login|Sucess
+Sat Dec  7 00:08:53 2024|tom|Login|Sucess
+Sat Dec  7 00:11:24 2024|tom|Login|Sucess
+Sat Dec  7 00:12:50 2024|tom|Login|Sucess
+Sat Dec  7 00:13:18 2024|tom|Login|Failure
+Sat Dec  7 00:18:17 2024|tom|Login|Failure
+Sat Dec  7 00:18:59 2024|tom|Login|Sucess
+Sat Dec  7 00:19:19 2024|tom|Login|Failure
+Sat Dec  7 00:20:02 2024|tom|Login|Failure
+Sat Dec  7 00:34:38 2024|tt|Login|Failure
+Sat Dec  7 00:35:00 2024|tom|Login|Failure
+Sat Dec  7 00:38:07 2024|tom|Login|Sucess
+Sat Dec  7 00:38:30 2024|tom|Login|Sucess
+Sat Dec  7 11:37:27 2024|sami|Login|Sucess
+Sat Dec  7 11:39:45 2024|adm|Login|Sucess
+Sat Dec  7 11:39:58 2024|tom|Login|Sucess
+Sat Dec  7 14:35:43 2024|sami|Login|Sucess
+Sat Dec  7 14:36:56 2024|sami|Login|Sucess
+Sat Dec  7 14:37:33 2024|sami|Login|Sucess
+Sat Dec  7 14:38:29 2024|sami|Login|Sucess
+Sat Dec  7 14:38:59 2024|sami|Login|Sucess
+Sat Dec  7 15:11:41 2024|sami|Login|Sucess
+Sat Dec  7 23:24:12 2024|sami|Login|Sucess
+Sat Dec  7 23:26:47 2024|ahmed|Login|Sucess
+Sat Dec  7 23:31:20 2024|ahmed|Login|Sucess
+Sat Dec  7 23:35:47 2024|ahmed|Login|Sucess
+Sat Dec  7 23:36:39 2024|ahmed|Login|Sucess
+Sat Dec  7 23:38:03 2024|ahmed|Login|Sucess
+Sat Dec  7 23:38:25 2024|ahmed|Login|Sucess
+Sat Dec  7 23:39:17 2024|sami|Login|Sucess
+Sun Dec  8 01:26:10 2024|sami|Login|Sucess
+Sun Dec  8 01:26:24 2024|adm|Login|Sucess
+Sun Dec  8 01:26:41 2024|ahmed|Login|Sucess
+Sun Dec  8 01:27:26 2024|sami|Login|Sucess
+Sun Dec  8 01:27:40 2024|adm|Login|Sucess
+Sun Dec  8 01:27:58 2024|wajeeh|Login|Sucess
+Sun Dec  8 01:28:39 2024|ahmed|Login|Sucess
+Sun Dec  8 12:11:35 2024|sami|Login|Sucess
+Sun Dec  8 12:19:56 2024|sami|Login|Sucess
+Sun Dec  8 12:21:04 2024|sami|Login|Sucess
+Sun Dec  8 19:15:48 2024|sami|Login|Sucess
+Sun Dec  8 19:15:59 2024|adm|Login|Sucess
+Thu Dec 19 11:33:26 2024|sami|Login|Sucess
+Thu Dec 19 11:33:51 2024|adm|Login|Sucess
+Sat May 10 17:49:54 2025|sami|Login|Sucess
+Sun May 10 00:47:07 2026|sami|Login|Sucess

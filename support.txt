@@ -1,0 +1,3 @@
+sami|I want to cancel my order|resolved|Your order is cancelled sucessfully
+sami|I need discount|resolved|We will provide with a code soon
+wajeeh|Which product is best for purchase?|resolved|Tshirts are the top selling right now

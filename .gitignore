@@ -1,0 +1,55 @@
+# Compiled binaries and objects
+*.exe
+*.out
+*.app
+*.obj
+*.o
+*.so
+*.dll
+*.a
+*.lib
+*.class
+
+# Build directories
+build/
+dist/
+Debug/
+Release/
+x64/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Visual Studio / VS Code cache
+.vs/
+.vscode/.browse.VC.db*
+*.VC.db
+*.VC.opendb
+
+# User and temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Optional: keep generated runtime data out of git
+# Uncomment if you do not want these mutable data files tracked
+# ActivityLogs.txt
+# announcement.txt
+# audit.txt
+# cart.txt
+# discount.txt
+# feedback.txt
+# orders.txt
+# otp.txt
+# preference.txt
+# salesreport.txt
+# support.txt
+# users.txt
+# wishlist.txt
